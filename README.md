@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=1796325822">
-    <img alt="Adib23704's GitHub Profile README" src="light_mode.svg?v=1796325822">
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=1796431528">
+    <img alt="Adib23704's GitHub Profile README" src="light_mode.svg?v=1796431528">
   </picture>
 
   <p align="center">
